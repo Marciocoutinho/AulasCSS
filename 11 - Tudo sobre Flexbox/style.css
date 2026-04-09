@@ -1,0 +1,56 @@
+html {
+  font-family: "Noto Sans", sans-serif;
+  background-color: #282828;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+}
+
+.titulo {
+  color: #e3e935;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: #333;
+  border: 1px solid #4e4c4c;
+  border-radius: 8px;
+  color: #fff;
+  text-align: center;
+  line-height: 150px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* Flexbox Row
+
+justify Content: flex-start: Alinha os itens no início do container.
+justify Content: flex-end: Alinha os itens no final do container.
+justify Content: center: Alinha os itens no centro do container.
+justify Content: space-between: Distribui os itens com espaço igual entre eles, 
+sem espaço nas extremidades.
+justify Content: space-around: Distribui os itens com espaço igual ao redor deles, 
+incluindo nas extremidades.
+justify Content: space-evenly: Distribui os itens com espaço igual entre eles, 
+incluindo nas extremidades.
+
+
+
+*/
+
+.row {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}

@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo geral da página */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f2f2f2;
+}
+
+/* Caixa de login */
+.login-container {
+  width: 300px;
+  background-color: #ffffff;
+  margin: 100px auto;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+/* Título do formulário */
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Campos de texto */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+/* Estilização do Botão Entrar */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2a7ae4;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/*Efeito simples ao passar o mouse*/
+button:hover {
+  background-color: #1f5fb8;
+  transition-duration: 1s;
+}
+
+/* Link de cadastro */
+.cadastro {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Estilo do link */
+
+.cadastro a {
+  color: #2a7ae4;
+  text-decoration: none;
+}
+
+.cadastro a:hover {
+  text-decoration: underline;
+}
+
+.esqueceusenha {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 10px;
+}
+
+.esqueceusenha a {
+  color: #2a7ae4;
+  text-decoration: none;
+}
